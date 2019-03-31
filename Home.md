@@ -1,4 +1,4 @@
-# Welcome to the JankenGmae wiki!
+# Welcome to the JankenGame wiki!
 〜First of all, "JangenGmae" had mistyped. is <span style="font-size: 200%">"JankenGame"</span>.〜
 
 <dl>
